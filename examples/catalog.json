@@ -1,0 +1,17 @@
+{
+  "row": ".product",
+  "min_rows": 2,
+  "unique_key": "id",
+  "fields": {
+    "id": {
+      "selector": "a",
+      "attr": "data-id"
+    },
+    "product": {
+      "selector": "a"
+    },
+    "price": {
+      "selector": ".price"
+    }
+  }
+}
